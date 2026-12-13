@@ -1,8 +1,25 @@
-# React + Vite
+# News Magazine
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Small React app that shows the top US headlines by category, using the [NewsAPI](https://newsapi.org) service.
 
-Currently, two official plugins are available:
+## What is inside
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- React 18 and Vite
+- Category menu
+- Article cards, with removed articles filtered out
+- Error message when the API does not answer
+
+Login and Signup are screens only. There is no backend.
+
+## Run it locally
+
+1. Get a free key at https://newsapi.org
+2. Copy `.env.example` to `.env` and put your key there
+3. Run:
+
+```sh
+npm ci
+npm run dev
+```
+
+The key ends up in the browser code, so use this for local practice, not for a public site.
